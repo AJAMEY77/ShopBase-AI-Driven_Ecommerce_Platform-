@@ -1,0 +1,72 @@
+-- Add 60 products across 4 categories (15 each)
+INSERT INTO public.products (name, description, price, category, image_url, stock_quantity) VALUES
+
+-- Electronics (15 products)
+('iPhone 15 Pro Max', 'Latest flagship smartphone with titanium design, A17 Pro chip, and professional camera system', 1199.99, 'electronics', 'https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500', 25),
+('Samsung Galaxy S24 Ultra', 'Premium Android smartphone with S Pen, 200MP camera, and AI features', 1299.99, 'electronics', 'https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500', 30),
+('MacBook Pro M3', 'Professional laptop with M3 chip, Liquid Retina XDR display', 1999.99, 'electronics', 'https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=500', 15),
+('iPad Pro 12.9"', 'Professional tablet with M2 chip, Liquid Retina XDR display', 1099.99, 'electronics', 'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=500', 20),
+('AirPods Pro 2nd Gen', 'Premium wireless earbuds with adaptive transparency and spatial audio', 249.99, 'electronics', 'https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=500', 50),
+('Sony WH-1000XM5', 'Industry-leading noise canceling wireless headphones', 399.99, 'electronics', 'https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500', 35),
+('Samsung 65" QLED TV', '4K Smart TV with Quantum Dot technology and Tizen OS', 1299.99, 'electronics', 'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=500', 12),
+('Nintendo Switch OLED', 'Portable gaming console with 7-inch OLED screen', 349.99, 'electronics', 'https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=500', 40),
+('PlayStation 5', 'Next-gen gaming console with ultra-high speed SSD', 499.99, 'electronics', 'https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=500', 8),
+('Apple Watch Series 9', 'Advanced smartwatch with health monitoring and fitness tracking', 399.99, 'electronics', 'https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=500', 45),
+('Canon EOS R5', 'Professional mirrorless camera with 45MP sensor and 8K video', 3899.99, 'electronics', 'https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=500', 6),
+('Dell XPS 13 Plus', 'Ultra-thin premium laptop with 13.4-inch InfinityEdge display', 1299.99, 'electronics', 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500', 18),
+('Bose SoundLink Mini', 'Compact Bluetooth speaker with premium sound quality', 199.99, 'electronics', 'https://images.unsplash.com/photo-1608043152269-423dbee8d19b?w=500', 60),
+('GoPro Hero 12', 'Action camera with 5.3K video recording and waterproof design', 399.99, 'electronics', 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500', 25),
+('Amazon Echo Dot 5th Gen', 'Smart speaker with Alexa voice control and improved sound', 49.99, 'electronics', 'https://images.unsplash.com/photo-1543512214-318c7553f230?w=500', 100),
+
+-- Fashion (15 products)
+('Nike Air Force 1', 'Classic white leather sneakers with timeless style', 110.00, 'fashion', 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500', 75),
+('Adidas Ultraboost 22', 'Premium running shoes with BOOST midsole technology', 180.00, 'fashion', 'https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=500', 60),
+('Levi''s 501 Original Jeans', 'Classic straight-fit jeans with authentic vintage styling', 89.99, 'fashion', 'https://images.unsplash.com/photo-1542272604-787c3835535d?w=500', 120),
+('Patagonia Down Jacket', 'Lightweight down insulation jacket for outdoor adventures', 229.99, 'fashion', 'https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?w=500', 35),
+('Ray-Ban Aviator Classic', 'Iconic aviator sunglasses with crystal lenses', 154.99, 'fashion', 'https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500', 80),
+('Calvin Klein T-Shirt', 'Premium cotton crew neck t-shirt with logo detail', 29.99, 'fashion', 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500', 200),
+('Michael Kors Handbag', 'Luxury leather handbag with signature hardware', 298.00, 'fashion', 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500', 25),
+('Cashmere Wool Scarf', 'Ultra-soft cashmere scarf in classic plaid pattern', 79.99, 'fashion', 'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500', 45),
+('Nike Dri-FIT Hoodie', 'Moisture-wicking pullover hoodie for active lifestyle', 65.00, 'fashion', 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500', 90),
+('Converse Chuck Taylor', 'Classic canvas sneakers with rubber toe cap', 55.00, 'fashion', 'https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500', 150),
+('Leather Bomber Jacket', 'Genuine leather jacket with ribbed cuffs and hem', 199.99, 'fashion', 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500', 20),
+('Designer Watch', 'Stainless steel watch with chronograph function', 189.99, 'fashion', 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=500', 30),
+('Silk Dress Shirt', 'Premium silk button-down shirt for formal occasions', 129.99, 'fashion', 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500', 40),
+('Yoga Leggings', 'High-waisted athletic leggings with compression fit', 49.99, 'fashion', 'https://images.unsplash.com/photo-1506629905057-f39a8dcba8d9?w=500', 85),
+('Winter Beanie', 'Cozy knit beanie hat in multiple color options', 24.99, 'fashion', 'https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=500', 120),
+
+-- Books (15 products) 
+('The Psychology of Money', 'Timeless lessons on wealth, greed, and happiness by Morgan Housel', 16.99, 'books', 'https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=500', 85),
+('Atomic Habits', 'An easy and proven way to build good habits by James Clear', 18.99, 'books', 'https://images.unsplash.com/photo-1532012197267-da84d127e765?w=500', 120),
+('The Lean Startup', 'How constant innovation creates radically successful businesses', 19.99, 'books', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500', 60),
+('Clean Code', 'A handbook of agile software craftsmanship by Robert Martin', 42.99, 'books', 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=500', 45),
+('Sapiens', 'A brief history of humankind by Yuval Noah Harari', 21.99, 'books', 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=500', 75),
+('Think and Grow Rich', 'Napoleon Hill''s timeless principles for success', 14.99, 'books', 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500', 95),
+('The 7 Habits of Highly Effective People', 'Stephen Covey''s powerful lessons in personal change', 17.99, 'books', 'https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=500', 110),
+('Design Patterns', 'Elements of reusable object-oriented software', 54.99, 'books', 'https://images.unsplash.com/photo-1621351183012-e2f9972dd9bf?w=500', 25),
+('The Alchemist', 'Paulo Coelho''s enchanting novel about following your dreams', 13.99, 'books', 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500', 140),
+('You Don''t Know JS', 'Deep dive into the core mechanisms of JavaScript', 39.99, 'books', 'https://images.unsplash.com/photo-1592496321847-c0d7bea1c8aa?w=500', 35),
+('The Power of Now', 'Eckhart Tolle''s guide to spiritual enlightenment', 15.99, 'books', 'https://images.unsplash.com/photo-1526243741027-444d633d7365?w=500', 80),
+('Mindset', 'The new psychology of success by Carol Dweck', 16.99, 'books', 'https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=500', 90),
+('The Subtle Art of Not Giving a F*ck', 'A counterintuitive approach to living a good life', 15.99, 'books', 'https://images.unsplash.com/photo-1544716278-e513176f20a5?w=500', 100),
+('Good to Great', 'Why some companies make the leap and others don''t', 22.99, 'books', 'https://images.unsplash.com/photo-1592496431122-2349e0fbc666?w=500', 55),
+('The Pragmatic Programmer', 'Your journey to mastery in software development', 49.99, 'books', 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=500', 30),
+
+-- Home & Garden (15 products)
+('Dyson V15 Vacuum', 'Cordless vacuum with laser dust detection and LCD screen', 749.99, 'home-garden', 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500', 20),
+('KitchenAid Stand Mixer', 'Professional 5-quart stand mixer for baking enthusiasts', 379.99, 'home-garden', 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500', 25),
+('Instant Pot Duo', '7-in-1 electric pressure cooker for quick and easy meals', 89.99, 'home-garden', 'https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=500', 60),
+('Philips Hue Smart Bulbs', 'Color-changing LED smart bulbs controlled by app', 199.99, 'home-garden', 'https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=500', 80),
+('Nespresso Coffee Machine', 'Premium espresso machine with milk frother', 299.99, 'home-garden', 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500', 35),
+('Weber Gas Grill', ' 3-burner propane gas grill perfect for outdoor cooking', 599.99, 'home-garden', 'https://images.unsplash.com/photo-1544025162-d76694265947?w=500', 15),
+('Roomba Robot Vacuum', 'Smart mapping robot vacuum with self-emptying base', 999.99, 'home-garden', 'https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=500', 12),
+('Memory Foam Mattress', 'Queen size gel-infused memory foam mattress', 699.99, 'home-garden', 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500', 18),
+('Cuisinart Food Processor', '14-cup food processor with multiple attachments', 199.99, 'home-garden', 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500', 40),
+('Outdoor Fire Pit', 'Steel fire pit perfect for backyard gatherings', 329.99, 'home-garden', 'https://images.unsplash.com/photo-1544025162-d76694265947?w=500', 22),
+('Indoor Plant Collection', 'Set of 5 low-maintenance houseplants with pots', 89.99, 'home-garden', 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500', 45),
+('Aromatherapy Diffuser', 'Ultrasonic essential oil diffuser with LED lights', 49.99, 'home-garden', 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500', 70),
+('Bamboo Cutting Board Set', 'Eco-friendly bamboo cutting boards in multiple sizes', 39.99, 'home-garden', 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500', 85),
+('Smart Thermostat', 'Wi-Fi enabled programmable thermostat with app control', 249.99, 'home-garden', 'https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=500', 30),
+('Garden Tool Set', 'Complete 10-piece gardening tool set with storage bag', 79.99, 'home-garden', 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500', 50)
+
+ON CONFLICT (name) DO NOTHING;
